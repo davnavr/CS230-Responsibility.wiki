@@ -1,6 +1,6 @@
 # COMPANY NAME
 
-## Long-Term Vision
+# Long-Term Vision
 1. What are the goals?
 > INSERT GOAL HERE
 2. Where did your idea come from?
@@ -8,6 +8,6 @@
 3. What is the purpose, values and mission?
 > SEE OUTLINE FOR MORE INFORMATION AND EXAMPLES
 
-## External Opportunities
+# External Opportunities
 
 
