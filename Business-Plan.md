@@ -22,4 +22,4 @@ INSERT STRATEGY LIST HERE DAV
 
 # Slogan
 
-> _INSERT SLOGAN HERE_
+> _Even you can have nice home_
