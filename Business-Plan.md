@@ -10,4 +10,16 @@
 
 # External Opportunities
 
+INSERT LIST HERE
 
+# Teams
+
+INSERT LIST OF PEOPLE HERE WITH PICTURES
+
+# Strategy
+
+INSERT STRATEGY LIST HERE
+
+# Slogan
+
+> INSERT SLOGAN HERE
