@@ -1,4 +1,4 @@
-# COMPANY NAME
+# Înter10r, LLC.
 
 # Long-Term Vision
 1. What are the goals?
