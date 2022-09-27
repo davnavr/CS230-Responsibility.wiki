@@ -22,16 +22,15 @@ INSERT LIST OF PEOPLE HERE WITH PICTURES
 
 TODO: Cleanup (OKRs for each milestone, 3-5)
 
-Year:
-1: AI prototype for simple 2D layouts, customers input room sizes, furniture sizes, etc. This is a test product launch for interested customers. Find funding from interested ventures
+- AI prototype for simple 2D layouts, customers input room sizes, furniture sizes, etc. This is a test product launch for interested customers. Find funding from interested ventures
 
-2: Launch a smartphone app? Customers use phone to take pictures of camera, AI creates model of their room
+- Launch a smartphone app? Customers use phone to take pictures of camera, AI creates model of their room
 
-3: More improvements to AI, remove manual input for some things
+- More improvements to AI, remove manual input for some things
 
-4: Development of algorithm to adjust for customer tastes
+- Development of algorithm to adjust for customer tastes
 
-5: Going public? Trading INTR stocks on NASDAQ? Maybe get bought by a larger company?
+- Going public? Trading INTR stocks on NASDAQ? Maybe get bought by a larger company?
 
 TODO: Fix later
 
