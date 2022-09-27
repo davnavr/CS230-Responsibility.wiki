@@ -18,7 +18,7 @@ INSERT LIST OF PEOPLE HERE WITH PICTURES
 
 # Strategy
 
-> Înter10r, LLC. aims to be on the frontier of Artificial Intelligence research and development to provide customers with the home that is right for them
+> Înter10r, LLC. aims to be on the frontier of Artificial Intelligence research and development to provide customers with the home that is right for them.
 
 TODO: Cleanup (OKRs for each milestone, 3-5)
 
