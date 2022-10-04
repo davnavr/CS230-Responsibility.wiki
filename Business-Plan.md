@@ -20,6 +20,18 @@ INSERT LIST OF PEOPLE HERE WITH PICTURES
 
 > Înter10r, LLC. aims to be on the frontier of Artificial Intelligence research and development to provide customers with the home that is right for them.
 
+## Artificial Intelligence Prototype
+
+> Artificial Intelligence will serve as the backbone of our business model, TODO: elaborate more
+
+TODO: Insert a picture here?
+
+### Goals
+
+- Develop an AI prototype by end of year 2, capable of handling simple 2D room layouts, room sizes, furniture, etc.
+- Include AI prototype in smartphone app? PLAN IS target is at least 100,000 downloads OR MAYBE INSTEAD 1,000 monthly users?
+- TODO: Do we want open source?
+
 TODO: Cleanup (OKRs for each milestone, 3-5)
 
 - AI prototype for simple 2D layouts, customers input room sizes, furniture sizes, etc. This is a test product launch for interested customers. Find funding from interested ventures
