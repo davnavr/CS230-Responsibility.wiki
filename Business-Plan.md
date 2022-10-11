@@ -45,6 +45,8 @@ TODO: Cleanup (OKRs for each milestone, 3-5)
 
 - Going public? Trading INTR stocks on NASDAQ? Maybe get bought by a larger company?
 
+- Partner with furniture companies (IKEA?) and maybe hotel chains to use our product?
+
 TODO: Fix later
 
 Customer lists what furniture they have and its sizes, gives size and layout of room -> AI takes that info and sees what it can place and where
