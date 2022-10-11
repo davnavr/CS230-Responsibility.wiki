@@ -2,11 +2,18 @@
 
 # Long-Term Vision
 1. What are the goals?
-> INSERT GOAL HERE
+> The goals of our startup include offering a service that is quick and simple to use, affordable, and just as professional as traditional interior design firms, while at the same time providing stellar proposals that fit our customers' various needs.
 2. Where did your idea come from?
-> INSERT IDEA HERE
+> Our idea came from a need we noticed in the industry. Traditional interior designers cost anywhere from $1893 to $12000, at a national average of $6300 (https://www.bobvila.com/articles/interior-designer-cost/). In addition, the design process can be a long one, potentially taking anywhere from 3-4 months. This is especially because of the need for client-designer back and forth communication over the course of the project (https://lamontbros.com/whole-house-remodeling-how-long-does-the-process-take/). We recognized that we had a unique solution that could cut down on the cost and time of this process by implementing artificial intelligence to generate the designs for our clients directly. Using complex algorithms and user-inputted specifications, our program can produce multiple floor plan designs for clients within minutes. Users can even adjust their requirements as they go, tweaking aspects of the design as desired. Ultimately, the process is as simple or as detailed as the client wishes it to be.
 3. What is the purpose, values and mission?
-> SEE OUTLINE FOR MORE INFORMATION AND EXAMPLES
+> The purpose of our company is to take the headache out of looking for a designer and make it easier for our clients to find the design that's right for them. Here at Interior, we value the feedback of our clients and consultants in refining our program to be the best it can be. Our mission is to provide users the tools, resources, and help they need to find their perfect design in record time.  
+
+	Key Questions:
+		1. How can we continue to improve our algorithms and customer support systems going forward?
+
+		2. How can we continue to streamline the process to make it as simple and quick to use as possible?
+
+		3. What drives us to innovate?
 
 # External Opportunities
 
