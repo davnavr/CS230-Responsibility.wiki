@@ -29,6 +29,7 @@ TODO: Insert a picture here?
 ### Goals
 
 - Develop an AI prototype by end of year 2, capable of handling simple 2D room layouts, room sizes, furniture, etc.
+- Hire interior designers to feed data into our AI
 - Include AI prototype in smartphone app? PLAN IS target is at least 100,000 downloads OR MAYBE INSTEAD 1,000 monthly users?
 - TODO: Do we want open source?
 
