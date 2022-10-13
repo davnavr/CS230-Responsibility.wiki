@@ -21,7 +21,17 @@ INSERT LIST HERE
 
 # Teams
 
-INSERT LIST OF PEOPLE HERE WITH PICTURES
+**Joseph Crawford**
+
+INSERT HEAD SHOT HERE
+
+Joseph is a Senior Manager at Interior, LLC.  He received an Associate's Degree in Computer Science from Diablo Valley College and is working towards his Bachelor's at California State University East Bay.
+
+Joseph is dedicated to championing diversity within the tech industry, and aims to ensure a tolerant work culture for his fellow employees.
+
+Joseph was awarded multiple certificates of programming excellence from Diablo Valley College.
+
+He is committed to continue learning throughout his career, and encourages the same to others in the industry.
 
 # Strategy
 
