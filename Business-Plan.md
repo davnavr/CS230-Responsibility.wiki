@@ -25,7 +25,7 @@ INSERT LIST HERE
 
 INSERT HEAD SHOT HERE
 
-Joseph is a Senior Manager at Interior, LLC.  He received an Associate's Degree in Computer Science from Diablo Valley College and is working towards his Bachelor's at California State University East Bay.
+Joseph is a Senior Manager at Înter10r, LLC.  He received an Associate's Degree in Computer Science from Diablo Valley College and is working towards his Bachelor's at California State University East Bay.
 
 Joseph is dedicated to championing diversity within the tech industry, and aims to ensure a tolerant work culture for his fellow employees.
 
