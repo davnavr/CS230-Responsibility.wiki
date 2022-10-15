@@ -68,7 +68,12 @@ TODO: Fix later
 
 Customer lists what furniture they have and its sizes, gives size and layout of room -> AI takes that info and sees what it can place and where
 
-INSERT CASE STUDY OF COMPETITORS HERE
+## The Competition
+
+The idea of utilizing AI technologies in the art and science of interior design is not a new idea. [Foyr, LLC](https://foyr.com/interior-design-software/) based in Philadelphia is one such example, providing a product similar to what we strive to provide.
+
+So what will Înter10r provide that its competitors will not?
+- INSERT CASE STUDY OF COMPETITORS HERE
 
 # Slogan
 
