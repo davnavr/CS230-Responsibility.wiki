@@ -1,5 +1,26 @@
 # Experimentation
 
+
+
+# Priorities
+
+## Artificial Intelligence Prototype
+
+In the last decade, tools for the creation of Artificial Intelligence have advanced to the point where development can now take a relatively short amount of time.
+
+Înter10r's approach will be as follows:
+1. Hire at least 30 real interior designers to provide training data
+2. Use at least 1,000 2D models of houses, apartments, etc. provided by those real interior designers as training data for the AI
+3. Improve the AI's model by utilizing real interior designers to grade the AI's outputs for the following inputs:
+   - Room dimensions
+   - Furniture types and sizes
+   - Number of residents
+   and grade with the following criteria:
+   - Style on a scale of 1 to 10 with 1 being absolutely dreadful
+   - Fire safety on a scale of 1 to 5 with 5 being illegal
+
+TODO: Note on how AI might not necessarily replace actual interior designers (compare to AI art)
+
 TODO: Clean this up
 
 Cheap first experiment, use open source AI tools, figure out what type of AI works best here?
@@ -7,6 +28,4 @@ Begin with simpler AI operating on 2d layout of a room
 Develop AI to take a 3D map of a room and determine types of furniture in it?
 Can train AI on data from customers, can have algorithm that adjusts to tastes of customers
 
-# Priorities
-
-AI
+## Website?
