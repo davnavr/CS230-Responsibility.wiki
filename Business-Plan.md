@@ -52,7 +52,9 @@ TODO: Insert a picture here?
 
 - Develop an AI prototype by end of year 2, capable of handling simple 2D room layouts, room sizes, furniture, etc.
 - Hire interior designers to feed data into our AI
+- Reliably score an average of at least 7 on [all metrics](https://github.com/davnavr/CS230-Responsibility/wiki/Experimentation-&-Priorities#artificial-intelligence-prototype)
 - Include AI prototype in smartphone app? PLAN IS target is at least 100,000 downloads OR MAYBE INSTEAD 1,000 monthly users?
+- TODO: Move above to a new OKR
 - TODO: Do we want open source?
 
 TODO: Cleanup (OKRs for each milestone, 3-5)
