@@ -92,6 +92,10 @@ Determine what brands of furniture a customer has?
 
 ## Subscription Model
 
+## Event Planning
+
+Weddings, Conventions? Etc.
+
 ## The Competition
 
 The idea of utilizing AI technologies in the art and science of interior design is not a new idea. [Foyr, LLC](https://foyr.com/interior-design-software/) based in Philadelphia is one such example, providing a product similar to what we strive to provide.
