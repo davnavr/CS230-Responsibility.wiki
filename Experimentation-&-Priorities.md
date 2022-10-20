@@ -15,9 +15,10 @@ In the last decade, tools for the creation of Artificial Intelligence have advan
    - Room dimensions
    - Furniture types and sizes
    - Number of residents
-   and grade with the following criteria:
-   - Style on a scale of 1 to 10 with 1 being absolutely dreadful
-   - Fire safety on a scale of 1 to 5 with 5 being illegal
+   and grade with the following criteria on a scale of 1 to 10:
+   - Aesthetics, with 1 being absolutely dreadful
+   - Comfort
+   - Fire safety, with 1 being illegal
 
 TODO: Note on how AI might not necessarily replace actual interior designers (compare to AI art)
 
