@@ -24,6 +24,8 @@ TODO: Note on how AI might not necessarily replace actual interior designers (co
 
 TODO: Clean this up
 
+How to pay real interior designers when AI uses their design
+
 Cheap first experiment, use open source AI tools, figure out what type of AI works best here?
 Begin with simpler AI operating on 2d layout of a room
 Develop AI to take a 3D map of a room and determine types of furniture in it?
