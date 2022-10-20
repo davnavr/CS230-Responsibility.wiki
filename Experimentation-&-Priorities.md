@@ -11,11 +11,11 @@ In the last decade, tools for the creation of Artificial Intelligence have advan
 Înter10r's approach will be as follows:
 1. Hire at least 30 real interior designers to provide training data
 2. Use at least 1,000 2D models of houses, apartments, etc. provided by those real interior designers as training data for the AI
-3. Improve the AI's model by utilizing real interior designers to grade the AI's outputs for the following inputs:
+3. Provide the following inputs to the AI:
    - Room dimensions
    - Furniture types and sizes
    - Number of residents
-   and grade with the following criteria on a scale of 1 to 10:
+4. Improve the AI's model by utilizing real interior designers to grade the AI's outputs with the following criteria on a scale of 1 to 10:
    - Aesthetics, with 1 being absolutely dreadful
    - Comfort
    - Fire safety, with 1 being illegal
