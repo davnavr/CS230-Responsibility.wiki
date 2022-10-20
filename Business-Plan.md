@@ -21,7 +21,12 @@ References
 [2] https://lamontbros.com/whole-house-remodeling-how-long-does-the-process-take/
 
 # External Opportunities
-
+As stated in Ethnics Policy, our main external opportunities are as follows:
+1. Furniture Companies
+2. Analytic entities
+3. Household brand
+4. Mortgage entities
+5. Influencers
 INSERT LIST HERE
 
 # Teams
