@@ -84,13 +84,32 @@ Customer lists what furniture they have and its sizes, gives size and layout of 
 
 > A Website or Application that anyone can open on their phone or computer puts the power of our advanced AI in the palm of our customer's hand
 
-TODO
+### Objective
+
+An application is the way through which our customers will use our product: our AI interior designer.
+
+### Key Results
+
+By the end of Year 3, we aim to have:
+- A smartphone app to connect to our services (available via Apple Store, Google Play Store, etc.)
+- A web app to allow usage on any internet capable device
+
+## Subscription Model
+
+### Objective
+
+A subscription model would be the main way we monetize our product, providing us our source of revenue.
+
+### Key Results
+
+By the end of Year 4, we aim to have:
+- At least 100,000 total registered users
+- At least 20,000 basic tier customers
+- At least 500 INSERT NAME OF HIGHEST tier customers
 
 ## Room Scanning?
 
 Determine what brands of furniture a customer has?
-
-## Subscription Model
 
 ## Event Planning
 
