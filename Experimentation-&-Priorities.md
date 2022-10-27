@@ -43,9 +43,11 @@ An application available for desktop and mobile devices is what gives our custom
 
 ## Tools
 
-For mobile devices (Android, iOS, etc.), we will use INSERT NAME OF GUI FRAMEWORK HERE
+For mobile devices (Android, iOS, etc.), we will use [MAUI, a C# GUI framework](https://learn.microsoft.com/en-us/dotnet/maui/)
 
-For desktop devices, development will use INSERT NAME HERE
+For desktop devices, development will use [C# with Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor), which allows us to run C# code on the web browser via [WebAssembly](https://webassembly.org/)
+
+Utilizing the same language allows us to share common logic code that is not specific to a given target platform.
 
 # Priority
 
