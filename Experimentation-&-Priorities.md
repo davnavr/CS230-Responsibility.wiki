@@ -8,6 +8,10 @@
 
 In the last decade, tools for the creation of Artificial Intelligence have advanced to the point where development can now take a relatively short amount of time.
 
+We plan to use the following tools:
+
+- The popular machine learning Python library [https://www.tensorflow.org/](TensorFlow), which also allows us to hire many experienced programs
+
 Înter10r's approach will be as follows:
 1. Hire at least 30 real interior designers to provide training data
 2. Use at least 1,000 2D models of houses, apartments, etc. provided by those real interior designers as training data for the AI
