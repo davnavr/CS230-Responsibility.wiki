@@ -35,6 +35,8 @@ Begin with simpler AI operating on 2d layout of a room
 Develop AI to take a 3D map of a room and determine types of furniture in it?
 Can train AI on data from customers, can have algorithm that adjusts to tastes of customers
 
+Allow interior designers to contact us, can give us their opinion on the AI and how it performs
+
 ## The App
 
 An application available for desktop and mobile devices is what gives our customers access to our powerful AI system.
