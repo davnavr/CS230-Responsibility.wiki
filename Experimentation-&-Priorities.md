@@ -1,9 +1,5 @@
 # Experimentation
 
-
-
-# Priorities
-
 ## Artificial Intelligence Prototype
 
 In the last decade, tools for the creation of Artificial Intelligence have advanced to the point where development can now take a relatively short amount of time.
@@ -36,3 +32,9 @@ Develop AI to take a 3D map of a room and determine types of furniture in it?
 Can train AI on data from customers, can have algorithm that adjusts to tastes of customers
 
 ## Website?
+
+# Priority
+
+As the AI will be the backbone of our business model, development of our algorithm is our highest priority.
+
+TODO Explain More
