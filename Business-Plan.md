@@ -126,14 +126,17 @@ Determine what brands of furniture a customer has?
 
 ## Event Planning
 
-Weddings, Conventions? Etc.
+Weddings, Conventions? Etc. What goes where?
+
+Support local businesses by sponsoring them, weddings and convention planner will suggest local businesses, catering
 
 ## The Competition
 
 The idea of utilizing AI technologies in the art and science of interior design is not a new idea. [Foyr, LLC](https://foyr.com/interior-design-software/) based in Philadelphia is one such example, providing a product similar to what we strive to provide.
 
 So what will Înter10r provide that its competitors will not?
-- INSERT CASE STUDY OF COMPETITORS HERE
+- We can derive existing information from customer's rooms, optimizing a layout tailored for *them*
+- 
 
 # Slogan
 
