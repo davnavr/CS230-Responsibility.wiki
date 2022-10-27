@@ -4,9 +4,13 @@
 
 In the last decade, tools for the creation of Artificial Intelligence have advanced to the point where development can now take a relatively short amount of time.
 
+### Tools
+
 We plan to use the following tools:
 
 - The popular machine learning Python library [https://www.tensorflow.org/](TensorFlow), which also allows us to hire many experienced programs
+
+### Approach
 
 Înter10r's approach will be as follows:
 1. Hire at least 30 real interior designers to provide training data
@@ -31,7 +35,15 @@ Begin with simpler AI operating on 2d layout of a room
 Develop AI to take a 3D map of a room and determine types of furniture in it?
 Can train AI on data from customers, can have algorithm that adjusts to tastes of customers
 
-## Website?
+## The App
+
+An application available for desktop and mobile devices is what gives our customers access to our powerful AI system.
+
+## Tools
+
+For mobile devices (Android, iOS, etc.), we will use INSERT NAME OF GUI FRAMEWORK HERE
+
+For desktop devices, development will use INSERT NAME HERE
 
 # Priority
 
