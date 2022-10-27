@@ -136,7 +136,7 @@ The idea of utilizing AI technologies in the art and science of interior design 
 
 So what will Înter10r provide that its competitors will not?
 - We can derive existing information from customer's rooms, optimizing a layout tailored for *them*
-- 
+- We go beyond interior design, also providing event planning
 
 # Slogan
 
