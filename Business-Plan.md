@@ -109,6 +109,19 @@ By the end of Year 4, we aim to have:
 
 ## Room Scanning?
 
+> Almost like magic, we plan to create a tool to allow users to use their current rooms and layouts as inputs to our AI, giving us a powerful product that our competition won't have.
+
+### Objective
+
+Creation of a tool that can take image data and produce a map of a room, with its furniture.
+
+### Key Results
+
+By the end of Year 5, we aim to have:
+
+
+TODO
+
 Determine what brands of furniture a customer has?
 
 ## Event Planning
