@@ -2,7 +2,7 @@
 
 # Long-Term Vision
 1. What are the goals?
-> The goals of our startup include offering a service that is quick and simple to use, affordable, and just as professional as traditional interior design firms, while at the same time providing stellar proposals that fit our customers' various needs.
+> The goals of our startup include offering a service that is quick and simple to use, affordable, and just as professional as traditional interior design firms, while at the same time providing stellar proposals that fit our customers' various needs. We also want to offer event planning services, and allow for users to share their current room layouts to help us give them a more personalized result.
 2. Where did your idea come from?
 > Our idea came from a need we noticed in the industry. Traditional interior designers cost anywhere from $1893 to $12000, at a national average of $6300 [1]. In addition, the design process can be a long one, potentially taking anywhere from 3-4 months. This is especially because of the need for client-designer back and forth communication over the course of the project [2]. We recognized that we had a unique solution that could cut down on the cost and time of this process by implementing artificial intelligence to generate the designs for our clients directly. Using complex algorithms and user-inputted specifications, our program can produce multiple floor plan designs for clients within minutes. Users can even adjust their requirements as they go, tweaking aspects of the design as desired. Ultimately, the process is as simple or as detailed as the client wishes it to be.
 3. What is the purpose, values and mission?
