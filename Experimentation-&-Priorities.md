@@ -8,7 +8,7 @@ In the last decade, tools for the creation of Artificial Intelligence have advan
 
 We plan to use the following tools:
 
-- The popular machine learning Python library [TensorFlow](https://www.tensorflow.org/), which also allows us to hire many experienced programs
+- The popular machine learning Python library [TensorFlow](https://www.tensorflow.org/), which also allows us to hire many experienced programmers
 
 ### Approach
 
