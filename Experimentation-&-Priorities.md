@@ -51,6 +51,4 @@ Utilizing the same language allows us to share common logic code that is not spe
 
 # Priority
 
-As the AI will be the backbone of our business model, development of our algorithm is our highest priority.
-
-TODO Explain More
+As the AI will be the backbone of our business model, development of our algorithm is our highest priority. As such, we'll be spending a majority of our first several business cycles training the AI using designer, user, and QA tester feedback. As our product expands and we gather more users, we'll have more data to operate with, and thus give our AI more opportunities to learn and improve.
