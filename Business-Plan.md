@@ -104,9 +104,17 @@ By the end of Year 5, we aim to have:
 
 ## Event Planning
 
-Weddings, Conventions? Etc. What goes where?
+> We believe our AI can go beyond interior planning, event planning is a very confusing and difficult task that AI can assist with
 
-Support local businesses by sponsoring them, weddings and convention planner will suggest local businesses, catering
+### Objective
+
+Extension of our AI to event planning.
+
+### Key Results
+
+By the end of Year 5, we aim to have:
+- At least 100 events our AI helped planned
+- At least 500 local businesses supported by our AI's suggestions (e.g. restaurant suggestions for catering, etc.)
 
 ## The Competition
 
