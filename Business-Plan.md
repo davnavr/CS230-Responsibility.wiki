@@ -33,7 +33,7 @@ INSERT LIST HERE
 
 **Joseph Crawford**
 
-![image](https://user-images.githubusercontent.com/26889494/199649665-51486bce-76dd-4c36-b09f-cd533f5a9537.png)
+HEADSHOT
 
 Joseph is a Senior Manager at Înter10r, LLC.  He received an Associate's Degree in Computer Science from Diablo Valley College and is working towards his Bachelor's at California State University East Bay.
 
