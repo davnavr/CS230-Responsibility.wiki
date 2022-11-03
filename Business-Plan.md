@@ -99,8 +99,8 @@ Creation of a tool that can take image data and produce a map of a room, with it
 
 By the end of Year 5, we aim to have:
 
-> 5,000 monthly users that use our new imaging tool
-> Partner with at least three furniture manufacturers whose products our tool can identify
+- 5,000 monthly users that use our new imaging tool
+- Partner with at least three furniture manufacturers whose products our tool can identify
 
 ## Event Planning
 
