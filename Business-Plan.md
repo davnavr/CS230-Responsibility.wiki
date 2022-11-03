@@ -46,7 +46,8 @@ He is committed to continue learning throughout his career, and encourages the s
 
 **Phuong Nguyen**
 
-![suit1](https://user-images.githubusercontent.com/111471886/199837323-7ce0e8f1-8c1f-4970-a9d4-0d6e5db5a248.png)
+![suit1](https://user-images.githubusercontent.com/111471886/199837700-e13f2e92-93ff-41a3-890a-f9cc559371b5.png)
+
 
 
 Phuong is a Senior Engineer at Înter10r, LLC. He finished his Associate's Degree in Comupter Science and Mathematics in Ohlone College, and is on course for completion of his Bachelor's at California State University East Bay.
