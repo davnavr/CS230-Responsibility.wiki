@@ -49,7 +49,7 @@ He is committed to continue learning throughout his career, and encourages the s
 
 ## Artificial Intelligence Prototype
 
-> Artificial Intelligence will serve as the backbone of our business model, TODO: elaborate more
+> Artificial Intelligence will serve as the backbone of our business model, providing our customers the tools needed to customize their home layouts and more
 
 TODO: Insert a picture here?
 
@@ -58,27 +58,6 @@ TODO: Insert a picture here?
 - Develop an AI prototype by end of year 2, capable of handling simple 2D room layouts, room sizes, furniture, etc.
 - Hire interior designers to feed data into our AI
 - Reliably score an average of at least 7 on [all metrics](https://github.com/davnavr/CS230-Responsibility/wiki/Experimentation-&-Priorities#artificial-intelligence-prototype)
-- Include AI prototype in smartphone app? PLAN IS target is at least 100,000 downloads OR MAYBE INSTEAD 1,000 monthly users?
-- TODO: Move above to a new OKR
-- TODO: Do we want open source?
-
-TODO: Cleanup (OKRs for each milestone, 3-5)
-
-- AI prototype for simple 2D layouts, customers input room sizes, furniture sizes, etc. This is a test product launch for interested customers. Find funding from interested ventures
-
-- Launch a smartphone app? Customers use phone to take pictures of camera, AI creates model of their room
-
-- More improvements to AI, remove manual input for some things
-
-- Development of algorithm to adjust for customer tastes
-
-- Going public? Trading INTR stocks on NASDAQ? Maybe get bought by a larger company?
-
-- Partner with furniture companies (IKEA?) and maybe hotel chains to use our product?
-
-TODO: Fix later
-
-Customer lists what furniture they have and its sizes, gives size and layout of room -> AI takes that info and sees what it can place and where
 
 ## The App
 
@@ -93,6 +72,7 @@ An application is the way through which our customers will use our product: our 
 By the end of Year 3, we aim to have:
 - A smartphone app to connect to our services (available via Apple Store, Google Play Store, etc.)
 - A web app to allow usage on any internet capable device
+- A target of at least 100,000 downloads on all platforms and 1,000 monthly users
 
 ## Subscription Model
 
@@ -105,7 +85,7 @@ A subscription model would be the main way we monetize our product, providing us
 By the end of Year 4, we aim to have:
 - At least 100,000 total registered users
 - At least 20,000 basic tier customers
-- At least 500 INSERT NAME OF HIGHEST tier customers
+- At least 500 elite tier customers
 
 ## Room Scanning?
 
@@ -118,7 +98,6 @@ Creation of a tool that can take image data and produce a map of a room, with it
 ### Key Results
 
 By the end of Year 5, we aim to have:
-
 
 TODO
 
