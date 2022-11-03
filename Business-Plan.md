@@ -30,7 +30,10 @@ As stated in Ethnics Policy, our main external opportunities are as follows:
 INSERT LIST HERE
 
 # Teams
+**Hac K Erwin**
+![hacker1](https://user-images.githubusercontent.com/111471886/199838399-45a5a2cf-9d18-4fd0-8858-7009cec0df6d.jpg)
 
+Senior Security Specialist
 **Joseph Crawford**
 
 ![image](https://user-images.githubusercontent.com/26889494/199649902-42f88fb2-8992-4236-be7d-11ac084adcde.png)
