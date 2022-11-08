@@ -118,8 +118,8 @@ A subscription model would be the primary way we monetize our product, providing
 
 By the end of Year 4, we aim to have:
 - At least 100,000 total registered users
-- At least 20,000 basic tier customers
-- At least 500 elite tier customers
+- At least 20,000 essential tier customers
+- At least 500 elite-tier customers
 
 ## Room Scanning?
 
