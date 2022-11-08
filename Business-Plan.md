@@ -73,7 +73,7 @@ Phuong is has taken part in planning many events with the Vietnamese community i
 
 Phuong believes in innovation and strives to incorporate it to everyday life. This belief is the drive behind his journey in the technology industry.
 
-![IMG_2078](https://user-images.githubusercontent.com/53956804/200457114-9df2dbf1-8837-4ea7-bfae-6c718e83f567.jpg)
+![IMG_2078](https://user-images.githubusercontent.com/53956804/200457609-f6094e67-fc89-4cd4-b70f-fa9c9a4abee9.jpg)
 
 David is the Chief Technical Officer at Înter10r, LLC. He graduated with a Bachelor's Degree in Computer Science from California State University East Bay.
 
