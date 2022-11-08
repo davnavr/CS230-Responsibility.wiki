@@ -23,6 +23,7 @@ We plan to use the following tools:
    - Aesthetics, with 1 being absolutely dreadful
    - Comfort
    - Fire safety, with 1 being illegal
+5. Use customer's data with consent as training data to improve AI
 
 TODO: Note on how AI might not necessarily replace actual interior designers (compare to AI art)
 
