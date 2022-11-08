@@ -76,23 +76,23 @@ Phuong believes in innovation and strives to incorporate it to everyday life. Th
 
 # Strategy
 
-> Înter10r, LLC. aims to be on the frontier of Artificial Intelligence research and development to provide customers with the home that is right for them.
+> Înter10r, LLC. aims to be on the frontier of Artificial Intelligence research and development to provide customers with elegantly designed homes.
 
 ## Artificial Intelligence Prototype
 
-> Artificial Intelligence will serve as the backbone of our business model, providing our customers the tools needed to customize their home layouts and more
+> Artificial Intelligence will serve as the backbone of our business model, providing our customers with the tools to personalize their home layouts.
 
 TODO: Insert a picture here?
 
 ### Goals
 
-- Develop an AI prototype by end of year 2, capable of handling simple 2D room layouts, room sizes, furniture, etc.
+- Develop an AI prototype by the end of year 2, capable of handling simple 2D room layouts, room sizes, furniture, etc.
 - Hire interior designers to feed data into our AI
 - Reliably score an average of at least 7 on [all metrics](https://github.com/davnavr/CS230-Responsibility/wiki/Experimentation-&-Priorities#artificial-intelligence-prototype)
 
 ## The App
 
-> A Website or Application that anyone can open on their phone or computer puts the power of our advanced AI in the palm of our customer's hand
+> A Website or Application that anyone can open on their phone or computer puts the power of our advanced AI in the palm of our customer's hands.
 
 ### Objective
 
