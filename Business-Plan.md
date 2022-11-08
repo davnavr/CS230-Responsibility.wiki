@@ -31,6 +31,8 @@ INSERT LIST HERE
 
 # Teams
 
+**Moein Rumee**
+
 **Joseph Crawford**
 
 ![image](https://user-images.githubusercontent.com/26889494/199649902-42f88fb2-8992-4236-be7d-11ac084adcde.png)
