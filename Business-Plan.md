@@ -112,7 +112,7 @@ By the end of Year 3, we aim to have:
 
 ### Objective
 
-A subscription model would be the main way we monetize our product, providing us our source of revenue.
+A subscription model would be the primary way we monetize our product, providing us with our source of revenue.
 
 ### Key Results
 
