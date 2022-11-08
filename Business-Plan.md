@@ -99,13 +99,13 @@ TODO: Insert a picture here?
 
 ### Objective
 
-An application is the way through which our customers will use our product: our AI interior designer.
+An application is a way for our customers to use our product: our AI interior designer.
 
 ### Key Results
 
 By the end of Year 3, we aim to have:
 - A smartphone app to connect to our services (available via Apple Store, Google Play Store, etc.)
-- A web app to allow usage on any internet capable device
+- A web app to allow users on any internet-capable device
 - A target of at least 100,000 downloads on all platforms and 1,000 monthly users
 
 ## Subscription Model
