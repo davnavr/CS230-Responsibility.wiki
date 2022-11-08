@@ -33,6 +33,18 @@ INSERT LIST HERE
 
 **Moein Rumee**
 
+![12214758-1DEB-4AF5-BBD4-E397FE422226_4_5005_c](https://user-images.githubusercontent.com/89218730/200443233-41c4f28a-cac5-456c-954a-781bc8a3207b.jpeg)
+
+Moein U. Rumee is the CEO and Co-Founder of Înter10r, LLC. He received his Associate degree in Computer Information Systems and Mathematics from Mission College. Currently, he is pursuing his Bachelor's degree in Computer Science at California State University East Bay.
+
+Rumee is a first-generation immigrant. With limited resources, he has built a life for himself and his family in this country. He is an advocate of cultural diversity in personal as well as professional life.
+
+Rumee has served in leadership positions in multiple organizations at the university. He is a true believer in equal rights and professional safety.
+
+As a visionary leader, Rumee has ensured that Înter10r, LLC serves its true purpose in the tech industry while taking care of the needs of the employees.   
+
+
+
 **Joseph Crawford**
 
 ![image](https://user-images.githubusercontent.com/26889494/199649902-42f88fb2-8992-4236-be7d-11ac084adcde.png)
