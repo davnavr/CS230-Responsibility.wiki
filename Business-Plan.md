@@ -154,14 +154,14 @@ By the end of Year 5, we aim to have:
 The idea of utilizing technology in the art and science of interior design is not new. [IKEA](https://lapaas.com/ikea-case-study-history-of-ikea-ikea-business-model/) offers a similar service to ours with an augmented reality app that allows users to see how a particular piece of furniture will look in their home.
 
 So what have we learned from the case study of our competitors?
-- Brand Identity and Content Marketing are extremely important in distinguishing ourselves from competitors, particularly via social media
-- Offering stellar customer experiences is important for maintaining a consistent user base, and ensuring word of mouth recommendations to others in need of our service
-- Creative marketing campaigns are important for generating buzz about our service, and getting people not normally interested to look into our projects
+- Brand Identity and Content Marketing are essential in distinguishing ourselves from competitors, especially in social media
+- Offering stellar customer experiences is necessary for maintaining a consistent user base and ensuring word-of-mouth recommendations to others in need of our service
+- Creative marketing campaigns are crucial for generating buzz about our service and getting non-interested people to look into our projects
 
 What will Înter10r provide that its competitors will not?
 - We can derive existing information from customer's rooms, optimizing a layout tailored for *them*
 - We go beyond interior design, also providing event planning
-- We deliver our product straight to the customer, rather than targeting interior designers exclusively
+- We deliver our product straight to the customer rather than targeting interior designers exclusively
 
 # Slogan
 
