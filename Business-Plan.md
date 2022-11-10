@@ -1,5 +1,7 @@
 # Înter10r, LLC.
 
+![LOGO2](https://user-images.githubusercontent.com/26889494/201216141-9d8cca76-aa6f-46b8-99e1-90470c73f433.png)
+
 # Long-Term Vision
 1. What are the goals?
 > The goals of our startup include offering an AI service that is quick and simple to use, affordable, and just as professional as traditional interior design firms, while at the same time providing stellar proposals that fit our customers' various needs. We also want to offer event planning services, for venues that need a bit of sprucing up and extra prep before the big day.
