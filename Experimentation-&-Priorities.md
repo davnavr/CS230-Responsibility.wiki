@@ -8,7 +8,9 @@ In the last decade, tools for the creation of Artificial Intelligence have advan
 
 We plan to use the following tools:
 
-- The popular machine learning Python library [TensorFlow](https://www.tensorflow.org/), which also allows us to hire many experienced programmers
+- The popular machine learning Python library [TensorFlow](https://www.tensorflow.org/), which also allows us to hire many experienced programmers to work on our AI
+- [GitHub Enterprise](https://github.com/enterprise) to use as a centralized hub for all of our source code, bug tracking, and project management
+- [Amazon SageMaker](https://aws.amazon.com/sagemaker/) on which our AI will be trained and managed
 
 ### Approach
 
