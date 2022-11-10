@@ -156,7 +156,7 @@ The idea of utilizing technology in the art and science of interior design is no
 So what have we learned from the case study of our competitors?
 - Brand Identity and Content Marketing are extremely important in distinguishing ourselves from competitors, particularly via social media
 - Offering stellar customer experiences is important for maintaining a consistent user base, and ensuring word of mouth recommendations to others in need of our service
--Creative marketing campaigns are important for generating buzz about our service, and getting people not normally interested to look into our projects
+- Creative marketing campaigns are important for generating buzz about our service, and getting people not normally interested to look into our projects
 
 What will Înter10r provide that its competitors will not?
 - We can derive existing information from customer's rooms, optimizing a layout tailored for *them*
