@@ -27,7 +27,6 @@ As stated in Ethnics Policy, our main external opportunities are as follows:
 3. Household brand
 4. Mortgage entities
 5. Influencers
-INSERT LIST HERE
 
 # Teams
 
