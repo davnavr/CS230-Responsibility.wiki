@@ -39,7 +39,7 @@ For mobile devices (Android, iOS, etc.), we will use [MAUI, a C# GUI framework](
 
 For desktop devices, development will use [C# with Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor), which allows us to run C# code on the web browser via [WebAssembly](https://webassembly.org/)
 
-Utilizing the same language allows us to share common logic code that is not specific to a given target platform.
+While Python is popular with data scientists and contains many tools for AI, a modern language such as C# avoids the memory management problems of languages of C/C++ while providing features that make development easier such garbage collection and static typing which dynamically-typed languages lack. Utilizing the same language for mobile and desktop also allows us to share common logic code that is not specific to a given target platform, such as code for communicating with our AI.
 
 # Priorities
 
