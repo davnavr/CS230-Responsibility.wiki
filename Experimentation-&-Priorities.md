@@ -33,7 +33,7 @@ We plan to use the following tools:
 
 An application available for desktop and mobile devices is what gives our customers access to our powerful AI system.
 
-## Tools
+### Tools
 
 For mobile devices (Android, iOS, etc.), we will use [MAUI, a C# GUI framework](https://learn.microsoft.com/en-us/dotnet/maui/) to create simple applications that delivers our product into our customer's hand.
 
