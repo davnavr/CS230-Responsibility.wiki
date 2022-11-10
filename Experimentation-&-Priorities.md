@@ -41,6 +41,13 @@ For desktop devices, development will use [C# with Blazor](https://dotnet.micros
 
 While Python is popular with data scientists and contains many tools for AI, a modern language such as C# avoids the memory management problems of languages of C/C++ while providing features that make development easier such garbage collection and static typing which dynamically-typed languages lack. Utilizing the same language for mobile and desktop also allows us to share common logic code that is not specific to a given target platform, such as code for communicating with our AI.
 
+### Approach
+
+Concurrent with the development of our AI prototypes, our programmers will work on the following projects on GitHub:
+- Development of common code for communication with our servers and AI, serving as the backbone for the following projects.
+- Development of a website to interact and use our AI, allowing developers, early customers, and other interested parties to try and test our product
+- Development of a mobile app to give the everyday consumer easy access to our services
+
 # Priorities
 
 As the AI will be the backbone of our business model, development of our algorithm is our highest priority. As such, we'll be spending a majority of our first several business cycles training the AI using designer, user, and QA tester feedback. As our product expands and we gather more users, we'll have more data to operate with, and thus give our AI more opportunities to learn and improve.
