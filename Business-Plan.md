@@ -151,7 +151,7 @@ By the end of Year 5, we aim to have:
 
 ## The Competition
 
-The idea of utilizing technology in the art and science of interior design is not a new idea. [IKEA](https://lapaas.com/ikea-case-study-history-of-ikea-ikea-business-model/) offers a similar service to ours with an augmented reality app that allows users to see how a particular piece of furniture will look in their home.
+The idea of utilizing technology in the art and science of interior design is not new. [IKEA](https://lapaas.com/ikea-case-study-history-of-ikea-ikea-business-model/) offers a similar service to ours with an augmented reality app that allows users to see how a particular piece of furniture will look in their home.
 
 So what have we learned from the case study of our competitors?
 - Brand Identity and Content Marketing are extremely important in distinguishing ourselves from competitors, particularly via social media
