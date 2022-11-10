@@ -84,7 +84,7 @@ David is the Chief Technical Officer at Înter10r, LLC. He graduated with a Bach
 
 > Artificial Intelligence will serve as the backbone of our business model, providing our customers with the tools to personalize their home layouts.
 
-TODO: Insert a picture here?
+![New York 3D 1_o](https://user-images.githubusercontent.com/26889494/201203237-753530e4-7648-4689-a289-a8b1924b28e7.png)
 
 ### Goals
 
@@ -120,7 +120,7 @@ By the end of Year 4, we aim to have:
 - At least 20,000 essential tier customers
 - At least 500 elite-tier customers
 
-## Room Scanning?
+## Room Scanning
 
 > Almost like magic, we plan to create a tool to allow users to use their current rooms and layouts as inputs to our AI, giving us a powerful product that our competition won't have.
 
