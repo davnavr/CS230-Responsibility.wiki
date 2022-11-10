@@ -25,20 +25,9 @@ We plan to use the following tools:
    - Aesthetics, with 1 being absolutely dreadful
    - Comfort
    - Fire safety, with 1 being illegal
+   And any additional comments regarding the AI's performance
 5. Use customer's data with consent as training data to improve AI
-
-TODO: Note on how AI might not necessarily replace actual interior designers (compare to AI art)
-
-TODO: Clean this up
-
-How to pay real interior designers when AI uses their design
-
-Cheap first experiment, use open source AI tools, figure out what type of AI works best here?
-Begin with simpler AI operating on 2d layout of a room
-Develop AI to take a 3D map of a room and determine types of furniture in it?
-Can train AI on data from customers, can have algorithm that adjusts to tastes of customers
-
-Allow interior designers to contact us, can give us their opinion on the AI and how it performs
+6. Build on the model, allowing for 3D maps of rooms
 
 ## The App
 
@@ -52,6 +41,11 @@ For desktop devices, development will use [C# with Blazor](https://dotnet.micros
 
 Utilizing the same language allows us to share common logic code that is not specific to a given target platform.
 
-# Priority
+# Priorities
 
 As the AI will be the backbone of our business model, development of our algorithm is our highest priority. As such, we'll be spending a majority of our first several business cycles training the AI using designer, user, and QA tester feedback. As our product expands and we gather more users, we'll have more data to operate with, and thus give our AI more opportunities to learn and improve.
+
+Additionally, AI is coming under scrutiny in these past years for the potential to harm, so we must plan for and respond to the impacts our product has on the interior design market, specifically:
+- Acknowledging, hiring, and compensating interior designers for use as training data for our AI
+- Ensuring training data is not already the intellectual property of other interior designers
+- Ensuring training data from customers has been obtained with permission
