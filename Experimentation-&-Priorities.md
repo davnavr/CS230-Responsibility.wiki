@@ -35,9 +35,9 @@ An application available for desktop and mobile devices is what gives our custom
 
 ## Tools
 
-For mobile devices (Android, iOS, etc.), we will use [MAUI, a C# GUI framework](https://learn.microsoft.com/en-us/dotnet/maui/)
+For mobile devices (Android, iOS, etc.), we will use [MAUI, a C# GUI framework](https://learn.microsoft.com/en-us/dotnet/maui/) to create simple applications that delivers our product into our customer's hand.
 
-For desktop devices, development will use [C# with Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor), which allows us to run C# code on the web browser via [WebAssembly](https://webassembly.org/)
+For desktop devices, development will use [C# with Blazor](https://dotnet.microsoft.com/en-us/apps/aspnet/web-apps/blazor), which allows us to run C# code on the web browser via [WebAssembly](https://webassembly.org/) alongside the [HTML](https://www.w3docs.com/learn-html/html5-introduction.html) and [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) that describes the content of our websites. 
 
 While Python is popular with data scientists and contains many tools for AI, a modern language such as C# avoids the memory management problems of languages of C/C++ while providing features that make development easier such garbage collection and static typing which dynamically-typed languages lack. Utilizing the same language for mobile and desktop also allows us to share common logic code that is not specific to a given target platform, such as code for communicating with our AI.
 
