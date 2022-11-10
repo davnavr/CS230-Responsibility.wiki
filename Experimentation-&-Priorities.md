@@ -41,6 +41,10 @@ For desktop devices, development will use [C# with Blazor](https://dotnet.micros
 
 While Python is popular with data scientists and contains many tools for AI, a modern language such as C# avoids the memory management problems of languages of C/C++ while providing features that make development easier such garbage collection and static typing which dynamically-typed languages lack. Utilizing the same language for mobile and desktop also allows us to share common logic code that is not specific to a given target platform, such as code for communicating with our AI.
 
+To utilize the above effectively, we also take advantage of the following services:
+- [Microsoft Azure](https://azure.microsoft.com/en-us/resources/developers/net/) to run our C# applications and support our desktop and mobile apps
+- [Microsoft LUIS](https://azure.microsoft.com/en-us/products/cognitive-services/conversational-language-understanding/#overview) to add natural language processing to our applications, turning our customer's sentences into products
+
 ### Approach
 
 Concurrent with the development of our AI prototypes, our programmers will work on the following projects on GitHub:
