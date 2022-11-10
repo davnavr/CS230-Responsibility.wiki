@@ -43,7 +43,7 @@ While Python is popular with data scientists and contains many tools for AI, a m
 
 To utilize the above effectively, we also take advantage of the following services:
 - [Microsoft Azure](https://azure.microsoft.com/en-us/resources/developers/net/) to run our C# applications and support our desktop and mobile apps
-- [Microsoft LUIS](https://azure.microsoft.com/en-us/products/cognitive-services/conversational-language-understanding/#overview) to add natural language processing to our applications, turning our customer's sentences into products
+- [Microsoft LUIS](https://azure.microsoft.com/en-us/products/cognitive-services/conversational-language-understanding/#overview) to add natural language processing to our applications, turning our customer's sentences into products tailored for them
 
 ### Approach
 
