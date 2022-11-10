@@ -17,7 +17,7 @@
  
 
 # External Opportunities
-As stated in Ethnics Policy, our main external opportunities are as follows:
+As stated in Ethics Policy, our main external opportunities are as follows:
 1. Furniture Companies
 2. Analytic entities
 3. Household brand
