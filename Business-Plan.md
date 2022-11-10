@@ -76,6 +76,8 @@ Phuong believes in innovation and strives to incorporate it to everyday life. Th
 
 David is the Chief Technical Officer at Înter10r, LLC. He graduated with a Bachelor's Degree in Computer Science from California State University East Bay.
 
+David believes in the usage of old and new technologies in order to innovate and create new products, and that education and experimentation can help us improve the practices of the industry.
+
 # Strategy
 
 > Înter10r, LLC. aims to be on the frontier of Artificial Intelligence research and development to provide customers with elegantly designed homes.
