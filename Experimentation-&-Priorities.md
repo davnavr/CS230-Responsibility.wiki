@@ -11,6 +11,7 @@ We plan to use the following tools:
 - The popular machine learning Python library [TensorFlow](https://www.tensorflow.org/), which also allows us to hire many experienced programmers to work on our AI
 - [GitHub Enterprise](https://github.com/enterprise) to use as a centralized hub for all of our source code, bug tracking, and project management
 - [Amazon SageMaker](https://aws.amazon.com/sagemaker/) on which our AI will be trained and managed
+- [Microsoft Power BI](https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview) to collect and produce reports on large amounts of customer data
 
 ### Approach
 
