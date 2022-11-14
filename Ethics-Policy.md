@@ -12,4 +12,4 @@ Larry Ellison is a famous name in the world of big data. with experiences with b
 Sam Altman is the CEO of OpenAI. The vision of AI technology being used to contribute to the well-being of society shared by Altman and OpenAI resonates with ours. With his experience, he will help this Board with how we plan to utilize our AI so that we can maximize the benefit to our users.
 
 -Patrick Esser-
-Patrick Esser is a research scientist at Runway, and a lead component for the open source Stability AI with their stable diffusion. The commitment to enrich the AI research would benefit our board with  vision beyond monetization, and help us walk toward aiding others in the AI tech sphere. 
+Patrick Esser is a research scientist at Runway, and a lead component for the open source Stability AI with their stable diffusion. His commitment to enriching AI research would benefit our board, with an emphasis on vision beyond monetization, and help us walk toward aiding others in the AI tech sphere. 
