@@ -167,4 +167,4 @@ What will Înter10r provide that its competitors will not?
 
 # Slogan
 
-> _Even you can have a nice home_
+> _Even you can have a nice home™_
