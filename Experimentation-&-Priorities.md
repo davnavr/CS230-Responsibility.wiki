@@ -19,11 +19,17 @@ We plan to use the following tools:
 
 (Revised on December 1st)
 
+#### Stage 1
+
 The goal of this experiment is to determine whether an AI system is able to generate aesthetically pleasing rooms, as it will serve as the basis for our entire business model.
 
-We will hire 30 interior designers to create 300 2D models of various apartments and houses as our initial training data for our Generator AI. Our Generator AI will first initially work by being given a empty 2D grid layout of a room, and a list of 2D models of furniture to place and rearrange.
+We will hire 30 interior designers to create 300 2D models of various apartments and houses as our initial training data for our Generator AI. Our Generator AI will first initially work by being given a empty 2D grid layout of a room, and a list of 2D models of furniture to place and rearrange. This initial training stage is expected to take 1 year, while we gather subjects for our next stage.
 
-We will then review the Generator AI's output with two groups: our interior designers, and a showroom full of 100 consumers. We will ask our reviewers to rate the Generator AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
+#### Stage 2
+
+Concurrent with stage 1, we will assemble 100 consumers for use as test subjects for grading the AI's designs after stage 1.
+
+After the completion of stage 1, we will review the Generator AI's output with two groups: our interior designers, and a showroom full of 100 consumers. We will ask our reviewers to rate the Generator AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
 - Aesthetics
 - Comfort
 - Fire Safety
@@ -32,6 +38,8 @@ Obviously our methodology is a bit limited when it comes to comfort and aestheti
 
 We will also ask the following questions:
 TODO: INSERT QUESTIONS HERE
+
+#### Stage 3
 
 After gathering ratings on all 50 of the Generator AI's first designs, we now have an idea of what people view as aesthetically pleasing in terms of interior design. We will then create a new Critic AI, with those 50 designs and their corresponding ratings as its first inputs, to eventually guide the Generator AI in generating good designs.
 
