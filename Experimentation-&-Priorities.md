@@ -13,6 +13,26 @@ We plan to use the following tools:
 - [Amazon SageMaker](https://aws.amazon.com/sagemaker/) on which our AI will be trained and managed
 - [Microsoft Power BI](https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview) to collect and produce reports on large amounts of customer data
 
+#### THIS SECTION IS UNDER CONSTRUCTION ####
+
+### Experiment
+
+We will hire 30 interior designers to create 300 2D models of apartments and houses as our initial training data for our AI.
+
+We will then review the AI's output with two groups: our interior designers, and a showroom full of 100 consumers
+
+We will ask our reviewers to rate the AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
+- Aesthetics
+- Comfort
+- Fire Safety
+
+We will also ask the following questions:
+TODO: INSERT QUESTIONS HERE
+
+After gathering ratings on all 50 of the AI's first designs, we will use the top rated designs as new training data for the AI, to encourage
+the generation of designs similar to those that were highly rated, a
+
+TODO REMOVE SOME STUFF LATER
 ### Approach
 
 Înter10r's approach will be as follows:
