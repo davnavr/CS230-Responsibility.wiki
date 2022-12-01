@@ -21,7 +21,7 @@ We will hire 30 interior designers to create 300 2D models of apartments and hou
 
 We will then review the AI's output with two groups: our interior designers, and a showroom full of 100 consumers
 
-We will ask our reviewers to rate the AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
+We will ask our reviewers to rate the AI's output for 50 of its designs on the following criteria, each on a scale of 1 to 10, with 1 being terrible:
 - Aesthetics
 - Comfort
 - Fire Safety
