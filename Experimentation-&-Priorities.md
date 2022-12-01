@@ -13,7 +13,7 @@ We plan to use the following tools:
 - [Amazon SageMaker](https://aws.amazon.com/sagemaker/) on which our AI will be trained and managed
 - [Microsoft Power BI](https://learn.microsoft.com/en-us/power-bi/fundamentals/power-bi-overview) to collect and produce reports on large amounts of customer data
 
-#### THIS SECTION IS UNDER CONSTRUCTION ####
+#### THIS SECTION IS UNDER CONSTRUCTION PER TEACHER REQUEST ####
 
 ### Experiment
 
@@ -29,8 +29,7 @@ We will ask our reviewers to rate the AI's output for 50 of its designs on the f
 We will also ask the following questions:
 TODO: INSERT QUESTIONS HERE
 
-After gathering ratings on all 50 of the AI's first designs, we will use the top rated designs as new training data for the AI, to encourage
-the generation of designs similar to those that were highly rated, a
+After gathering ratings on all 50 of the AI's first designs, our developers will use the top rated designs as new training data for the AI, to encourage the generation of designs similar to those that were highly rated
 
 TODO REMOVE SOME STUFF LATER
 ### Approach
