@@ -19,6 +19,8 @@ We plan to use the following tools:
 
 (Revised on December 1st)
 
+The goal of this experiment is to determine whether an AI system is able to generate aesthetically pleasing rooms, as it will serve as the basis for our entire business model.
+
 We will hire 30 interior designers to create 300 2D models of various apartments and houses as our initial training data for our Generator AI. Our Generator AI will first initially work by being given a empty 2D grid layout of a room, and a list of 2D models of furniture to place and rearrange.
 
 We will then review the Generator AI's output with two groups: our interior designers, and a showroom full of 100 consumers. We will ask our reviewers to rate the Generator AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
