@@ -37,7 +37,9 @@ After the completion of stage 1, we will review the Generator AI's output with t
 Obviously our methodology is a bit limited when it comes to comfort and aesthetics, as these are rather subjective subjects. As such we will make sure that our test consumers are assembled from a random sample of the population to prevent skewing in any one particular aesthetic direction. We will also survey each test consumer's aesthetic preferences at the start of the test, so we can know if the styles the AI comes up with scores well based on those criteria.
 
 We will also ask the following questions:
-TODO: INSERT QUESTIONS HERE
+- "Why did you give these ratings for this design?"
+- "If there is anything that stood out to you about this particular design, what was it?"
+- And any other clarifying questions
 
 #### Stage 3
 
