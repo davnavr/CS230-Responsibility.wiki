@@ -19,11 +19,9 @@ We plan to use the following tools:
 
 (Revised on December 1st)
 
-We will hire 30 interior designers to create 300 2D models of various apartments and houses as our initial training data for our Generator AI. Our Generator AI will first initially work by being given a 2D grid layout of a room, and a list of 2D models of furniture to place and rearrange.
+We will hire 30 interior designers to create 300 2D models of various apartments and houses as our initial training data for our Generator AI. Our Generator AI will first initially work by being given a empty 2D grid layout of a room, and a list of 2D models of furniture to place and rearrange.
 
-We will then review the Generator AI's output with two groups: our interior designers, and a showroom full of 100 consumers
-
-We will ask our reviewers to rate the Generator AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
+We will then review the Generator AI's output with two groups: our interior designers, and a showroom full of 100 consumers. We will ask our reviewers to rate the Generator AI's output for 50 of its designs on the following criteria, on a scale of 1 to 10, with 1 being terrible:
 - Aesthetics
 - Comfort
 - Fire Safety
@@ -33,7 +31,9 @@ TODO: INSERT QUESTIONS HERE
 
 After gathering ratings on all 50 of the Generator AI's first designs, we now have an idea of what people view as aesthetically pleasing in terms of interior design. We will then create a new Critic AI, with those 50 designs and their corresponding ratings as its first inputs, to eventually guide the Generator AI in generating good designs.
 
-The Critic AI will also be further trained by working with the 300 initial designs provided by our 30 interior designers. It will go through and generate those same 1-10 ratings for each of the designs, which will be compared with the 1-10 ratings provided by the other 29 interior designs that did not design the particular design. We will aim for our Critic AI 
+The Critic AI will also be further trained by working with the 300 initial designs provided by our 30 interior designers. It will go through and generate those same 1-10 ratings for each of the designs, which will be compared with the 1-10 ratings provided by the other 29 interior designs that did not design the particular design. We will aim for our Critic AI to be the guide for the Generator AI, rejecting designs that are bad while keeping those that are good.
+
+Next, we will train our AI system on the furnishing of rooms with already existing furniture.
 
 TODO REMOVE SOME STUFF LATER
 ### Approach
