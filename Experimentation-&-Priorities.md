@@ -37,25 +37,7 @@ After gathering ratings on all 50 of the Generator AI's first designs, we now ha
 
 The Critic AI will also be further trained by working with the 300 initial designs provided by our 30 interior designers. It will go through and generate those same 1-10 ratings for each of the designs, which will be compared with the 1-10 ratings provided by the other 29 interior designs that did not design the particular design. We will aim for our Critic AI to be the guide for the Generator AI, rejecting designs that are bad while keeping those that are good.
 
-Next, we will train our AI system on the furnishing of rooms with already existing furniture.
-
-TODO REMOVE SOME STUFF LATER
-### Approach
-
-Înter10r's approach will be as follows:
-1. Hire at least 30 real interior designers to provide training data
-2. Use at least 1,000 2D models of houses, apartments, etc. provided by those real interior designers as training data for the AI
-3. Provide the following inputs to the AI:
-   - Room dimensions
-   - Furniture types and sizes
-   - Number of residents
-4. Improve the AI's model by utilizing real interior designers to grade the AI's outputs with the following criteria on a scale of 1 to 10:
-   - Aesthetics, with 1 being absolutely dreadful
-   - Comfort
-   - Fire safety, with 1 being illegal
-   And any additional comments regarding the AI's performance
-5. Use customer's data with consent as training data to improve AI
-6. Build on the model, allowing for 3D maps of rooms
+Our initial experiment allows us to determine the quality of our AI's output, allowing us to catch critical bugs relating to aspects of the room such as its fire safety. With our initial AI system, we can then build on our model later for more ambitious features, such as utilizing 3D models of rooms.
 
 ## The App
 
