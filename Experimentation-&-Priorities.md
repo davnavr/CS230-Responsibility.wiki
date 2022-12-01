@@ -43,7 +43,7 @@ We will also ask the following questions:
 
 #### Stage 3
 
-After gathering ratings on all 50 of the Generator AI's first designs, we now have an idea of what people view as aesthetically pleasing in terms of interior design. We will then create a new Critic AI, with those 50 designs and their corresponding ratings as its first inputs, to eventually guide the Generator AI in generating good designs.
+After gathering ratings on all 50 of the Generator AI's first designs, we now have an idea of what people view as aesthetically pleasing in terms of interior design. We will then create a new Critic AI, with those 50 designs and their corresponding ratings as its first inputs, to eventually guide the Generator AI in generating good designs. The Critic AI will be trained to give similar scores to the scores gathered in stage 2, and will output a final quality score, on a scale of 1-100, that ranks how good the Generator AI's output was, and can be used to guide the Generator AI on what designs are acceptable by preferring higher final scores.
 
 The Critic AI will also be further trained by working with the 300 initial designs provided by our 30 interior designers. It will go through and generate those same 1-10 ratings for each of the designs, which will be compared with the 1-10 ratings provided by the other 29 interior designs that did not design the particular design. We will aim for our Critic AI to be the guide for the Generator AI, rejecting designs that are bad while keeping those that are good.
 
